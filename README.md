@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 142 Amazing Supporters
+### ⭐ 143 Amazing Supporters
 
 </div>
 
@@ -1911,6 +1911,18 @@ Thanks to everyone supporting this project!
          alt="mithunlingala30" />
     <br/>
     <strong>@mithunlingala30</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/SrivarsanK">
+    <img src="https://avatars.githubusercontent.com/u/199361054?v=4&size=120"
+         width="90"
+         height="90"
+         alt="SrivarsanK" />
+    <br/>
+    <strong>@SrivarsanK</strong>
   </a>
 </td>
 
