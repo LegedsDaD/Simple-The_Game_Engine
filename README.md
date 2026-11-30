@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 143 Amazing Supporters
+### ⭐ 144 Amazing Supporters
 
 </div>
 
@@ -1923,6 +1923,18 @@ Thanks to everyone supporting this project!
          alt="SrivarsanK" />
     <br/>
     <strong>@SrivarsanK</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/brunnoceo">
+    <img src="https://avatars.githubusercontent.com/u/362584142?v=4&size=120"
+         width="90"
+         height="90"
+         alt="brunnoceo" />
+    <br/>
+    <strong>@brunnoceo</strong>
   </a>
 </td>
 
