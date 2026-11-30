@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 144 Amazing Supporters
+### ⭐ 145 Amazing Supporters
 
 </div>
 
@@ -1935,6 +1935,18 @@ Thanks to everyone supporting this project!
          alt="brunnoceo" />
     <br/>
     <strong>@brunnoceo</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/khoavd18">
+    <img src="https://avatars.githubusercontent.com/u/162529207?v=4&size=120"
+         width="90"
+         height="90"
+         alt="khoavd18" />
+    <br/>
+    <strong>@khoavd18</strong>
   </a>
 </td>
 
