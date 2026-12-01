@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 146 Amazing Supporters
+### ⭐ 147 Amazing Supporters
 
 </div>
 
@@ -1961,6 +1961,18 @@ Thanks to everyone supporting this project!
          alt="Adjureee" />
     <br/>
     <strong>@Adjureee</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/TarunMR007">
+    <img src="https://avatars.githubusercontent.com/u/209085915?v=4&size=120"
+         width="90"
+         height="90"
+         alt="TarunMR007" />
+    <br/>
+    <strong>@TarunMR007</strong>
   </a>
 </td>
 
