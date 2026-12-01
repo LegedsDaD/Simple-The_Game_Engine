@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 145 Amazing Supporters
+### ⭐ 146 Amazing Supporters
 
 </div>
 
@@ -1947,6 +1947,20 @@ Thanks to everyone supporting this project!
          alt="khoavd18" />
     <br/>
     <strong>@khoavd18</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/Adjureee">
+    <img src="https://avatars.githubusercontent.com/u/167066974?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Adjureee" />
+    <br/>
+    <strong>@Adjureee</strong>
   </a>
 </td>
 
