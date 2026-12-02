@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 147 Amazing Supporters
+### ⭐ 148 Amazing Supporters
 
 </div>
 
@@ -1973,6 +1973,18 @@ Thanks to everyone supporting this project!
          alt="TarunMR007" />
     <br/>
     <strong>@TarunMR007</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/Mahinul-Islam-Mahin">
+    <img src="https://avatars.githubusercontent.com/u/91742281?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Mahinul-Islam-Mahin" />
+    <br/>
+    <strong>@Mahinul-Islam-Mahin</strong>
   </a>
 </td>
 
