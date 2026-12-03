@@ -1978,13 +1978,13 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/Mahinul-Islam-Mahin">
-    <img src="https://avatars.githubusercontent.com/u/91742281?v=4&size=120"
+  <a href="https://github.com/haseeb45555">
+    <img src="https://avatars.githubusercontent.com/u/318666090?v=4&size=120"
          width="90"
          height="90"
-         alt="Mahinul-Islam-Mahin" />
+         alt="haseeb45555" />
     <br/>
-    <strong>@Mahinul-Islam-Mahin</strong>
+    <strong>@haseeb45555</strong>
   </a>
 </td>
 
