@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 149 Amazing Supporters
+### ⭐ 150 Amazing Supporters
 
 </div>
 
@@ -1997,6 +1997,18 @@ Thanks to everyone supporting this project!
          alt="TanayHingane" />
     <br/>
     <strong>@TanayHingane</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/Zakii360">
+    <img src="https://avatars.githubusercontent.com/u/269820836?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Zakii360" />
+    <br/>
+    <strong>@Zakii360</strong>
   </a>
 </td>
 
