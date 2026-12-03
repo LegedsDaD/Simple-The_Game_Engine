@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 148 Amazing Supporters
+### ⭐ 149 Amazing Supporters
 
 </div>
 
@@ -1985,6 +1985,18 @@ Thanks to everyone supporting this project!
          alt="haseeb45555" />
     <br/>
     <strong>@haseeb45555</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/TanayHingane">
+    <img src="https://avatars.githubusercontent.com/u/157800375?v=4&size=120"
+         width="90"
+         height="90"
+         alt="TanayHingane" />
+    <br/>
+    <strong>@TanayHingane</strong>
   </a>
 </td>
 
