@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 150 Amazing Supporters
+### ⭐ 151 Amazing Supporters
 
 </div>
 
@@ -2009,6 +2009,20 @@ Thanks to everyone supporting this project!
          alt="Zakii360" />
     <br/>
     <strong>@Zakii360</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/Cy-bit-commits">
+    <img src="https://avatars.githubusercontent.com/u/213977696?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Cy-bit-commits" />
+    <br/>
+    <strong>@Cy-bit-commits</strong>
   </a>
 </td>
 
