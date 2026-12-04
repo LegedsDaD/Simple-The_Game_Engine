@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 151 Amazing Supporters
+### ⭐ 152 Amazing Supporters
 
 </div>
 
@@ -2023,6 +2023,18 @@ Thanks to everyone supporting this project!
          alt="Cy-bit-commits" />
     <br/>
     <strong>@Cy-bit-commits</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/omgajjar1976">
+    <img src="https://avatars.githubusercontent.com/u/170194015?v=4&size=120"
+         width="90"
+         height="90"
+         alt="omgajjar1976" />
+    <br/>
+    <strong>@omgajjar1976</strong>
   </a>
 </td>
 
