@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 155 Amazing Supporters
+### ⭐ 156 Amazing Supporters
 
 </div>
 
@@ -2071,6 +2071,20 @@ Thanks to everyone supporting this project!
          alt="sreenidhbonagiri" />
     <br/>
     <strong>@sreenidhbonagiri</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/lifebeginner0-bot">
+    <img src="https://avatars.githubusercontent.com/u/272412857?v=4&size=120"
+         width="90"
+         height="90"
+         alt="lifebeginner0-bot" />
+    <br/>
+    <strong>@lifebeginner0-bot</strong>
   </a>
 </td>
 
