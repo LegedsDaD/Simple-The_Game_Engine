@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 156 Amazing Supporters
+### ⭐ 157 Amazing Supporters
 
 </div>
 
@@ -2085,6 +2085,18 @@ Thanks to everyone supporting this project!
          alt="lifebeginner0-bot" />
     <br/>
     <strong>@lifebeginner0-bot</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/rabbxdev">
+    <img src="https://avatars.githubusercontent.com/u/280131170?v=4&size=120"
+         width="90"
+         height="90"
+         alt="rabbxdev" />
+    <br/>
+    <strong>@rabbxdev</strong>
   </a>
 </td>
 
