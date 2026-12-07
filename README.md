@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 161 Amazing Supporters
+### ⭐ 162 Amazing Supporters
 
 </div>
 
@@ -2147,6 +2147,18 @@ Thanks to everyone supporting this project!
          alt="Aashish-po" />
     <br/>
     <strong>@Aashish-po</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/naheel0">
+    <img src="https://avatars.githubusercontent.com/u/191262736?v=4&size=120"
+         width="90"
+         height="90"
+         alt="naheel0" />
+    <br/>
+    <strong>@naheel0</strong>
   </a>
 </td>
 
