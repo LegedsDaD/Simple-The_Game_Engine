@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 157 Amazing Supporters
+### ⭐ 158 Amazing Supporters
 
 </div>
 
@@ -2097,6 +2097,18 @@ Thanks to everyone supporting this project!
          alt="rabbxdev" />
     <br/>
     <strong>@rabbxdev</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/haykmv066-spec">
+    <img src="https://avatars.githubusercontent.com/u/363890553?v=4&size=120"
+         width="90"
+         height="90"
+         alt="haykmv066-spec" />
+    <br/>
+    <strong>@haykmv066-spec</strong>
   </a>
 </td>
 
