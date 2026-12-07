@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 159 Amazing Supporters
+### ⭐ 160 Amazing Supporters
 
 </div>
 
@@ -2121,6 +2121,18 @@ Thanks to everyone supporting this project!
          alt="Muhammad-Iqbal-Latif" />
     <br/>
     <strong>@Muhammad-Iqbal-Latif</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/not2pixel">
+    <img src="https://avatars.githubusercontent.com/u/174719564?v=4&size=120"
+         width="90"
+         height="90"
+         alt="not2pixel" />
+    <br/>
+    <strong>@not2pixel</strong>
   </a>
 </td>
 
