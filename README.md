@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 158 Amazing Supporters
+### ⭐ 159 Amazing Supporters
 
 </div>
 
@@ -2109,6 +2109,18 @@ Thanks to everyone supporting this project!
          alt="haykmv066-spec" />
     <br/>
     <strong>@haykmv066-spec</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/Muhammad-Iqbal-Latif">
+    <img src="https://avatars.githubusercontent.com/u/290488498?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Muhammad-Iqbal-Latif" />
+    <br/>
+    <strong>@Muhammad-Iqbal-Latif</strong>
   </a>
 </td>
 
