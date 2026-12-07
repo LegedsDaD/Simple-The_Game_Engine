@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 162 Amazing Supporters
+### ⭐ 160 Amazing Supporters
 
 </div>
 
@@ -1954,18 +1954,6 @@ Thanks to everyone supporting this project!
 <tr>
 
 <td align="center" width="20%">
-  <a href="https://github.com/Adjureee">
-    <img src="https://avatars.githubusercontent.com/u/167066974?v=4&size=120"
-         width="90"
-         height="90"
-         alt="Adjureee" />
-    <br/>
-    <strong>@Adjureee</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
   <a href="https://github.com/TarunMR007">
     <img src="https://avatars.githubusercontent.com/u/209085915?v=4&size=120"
          width="90"
@@ -2012,8 +2000,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Cy-bit-commits">
@@ -2026,6 +2012,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/sarasinha1207">
@@ -2074,8 +2062,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/lifebeginner0-bot">
@@ -2088,6 +2074,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/rabbxdev">
@@ -2136,29 +2124,15 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
-  <a href="https://github.com/Aashish-po">
-    <img src="https://avatars.githubusercontent.com/u/161148464?v=4&size=120"
+  <a href="https://github.com/willowilly">
+    <img src="https://avatars.githubusercontent.com/u/106379333?v=4&size=120"
          width="90"
          height="90"
-         alt="Aashish-po" />
+         alt="willowilly" />
     <br/>
-    <strong>@Aashish-po</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
-  <a href="https://github.com/naheel0">
-    <img src="https://avatars.githubusercontent.com/u/191262736?v=4&size=120"
-         width="90"
-         height="90"
-         alt="naheel0" />
-    <br/>
-    <strong>@naheel0</strong>
+    <strong>@willowilly</strong>
   </a>
 </td>
 
