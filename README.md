@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 161 Amazing Supporters
+### ⭐ 160 Amazing Supporters
 
 </div>
 
@@ -2102,18 +2102,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/Muhammad-Iqbal-Latif">
-    <img src="https://avatars.githubusercontent.com/u/290488498?v=4&size=120"
-         width="90"
-         height="90"
-         alt="Muhammad-Iqbal-Latif" />
-    <br/>
-    <strong>@Muhammad-Iqbal-Latif</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
   <a href="https://github.com/not2pixel">
     <img src="https://avatars.githubusercontent.com/u/174719564?v=4&size=120"
          width="90"
@@ -2136,8 +2124,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/DMS-ranil">
