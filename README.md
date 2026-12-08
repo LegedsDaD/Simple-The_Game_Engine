@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 160 Amazing Supporters
+### ⭐ 161 Amazing Supporters
 
 </div>
 
@@ -2133,6 +2133,20 @@ Thanks to everyone supporting this project!
          alt="ChalynAI" />
     <br/>
     <strong>@ChalynAI</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/littleghost16">
+    <img src="https://avatars.githubusercontent.com/u/317137731?v=4&size=120"
+         width="90"
+         height="90"
+         alt="littleghost16" />
+    <br/>
+    <strong>@littleghost16</strong>
   </a>
 </td>
 
