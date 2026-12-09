@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 167 Amazing Supporters
+### ⭐ 168 Amazing Supporters
 
 </div>
 
@@ -2221,6 +2221,18 @@ Thanks to everyone supporting this project!
          alt="khilesh321" />
     <br/>
     <strong>@khilesh321</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/jyolsna-work">
+    <img src="https://avatars.githubusercontent.com/u/363030929?v=4&size=120"
+         width="90"
+         height="90"
+         alt="jyolsna-work" />
+    <br/>
+    <strong>@jyolsna-work</strong>
   </a>
 </td>
 
