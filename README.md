@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 165 Amazing Supporters
+### ⭐ 166 Amazing Supporters
 
 </div>
 
@@ -2195,6 +2195,20 @@ Thanks to everyone supporting this project!
          alt="soumadipbiswas20013-droid" />
     <br/>
     <strong>@soumadipbiswas20013-droid</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/Sujalgayakwad">
+    <img src="https://avatars.githubusercontent.com/u/153064407?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Sujalgayakwad" />
+    <br/>
+    <strong>@Sujalgayakwad</strong>
   </a>
 </td>
 
