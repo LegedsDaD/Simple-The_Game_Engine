@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 169 Amazing Supporters
+### ⭐ 170 Amazing Supporters
 
 </div>
 
@@ -2245,6 +2245,18 @@ Thanks to everyone supporting this project!
          alt="Muhammad-Iqbal-Latif" />
     <br/>
     <strong>@Muhammad-Iqbal-Latif</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/klsdfernando">
+    <img src="https://avatars.githubusercontent.com/u/254255737?v=4&size=120"
+         width="90"
+         height="90"
+         alt="klsdfernando" />
+    <br/>
+    <strong>@klsdfernando</strong>
   </a>
 </td>
 
