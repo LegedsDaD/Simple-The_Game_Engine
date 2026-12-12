@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 174 Amazing Supporters
+### ⭐ 175 Amazing Supporters
 
 </div>
 
@@ -2307,6 +2307,18 @@ Thanks to everyone supporting this project!
          alt="bindsrinesh" />
     <br/>
     <strong>@bindsrinesh</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/Adisanopalz">
+    <img src="https://avatars.githubusercontent.com/u/125327944?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Adisanopalz" />
+    <br/>
+    <strong>@Adisanopalz</strong>
   </a>
 </td>
 
