@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 171 Amazing Supporters
+### ⭐ 172 Amazing Supporters
 
 </div>
 
@@ -2271,6 +2271,18 @@ Thanks to everyone supporting this project!
          alt="virensingh011" />
     <br/>
     <strong>@virensingh011</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/suvratjainX">
+    <img src="https://avatars.githubusercontent.com/u/232150503?v=4&size=120"
+         width="90"
+         height="90"
+         alt="suvratjainX" />
+    <br/>
+    <strong>@suvratjainX</strong>
   </a>
 </td>
 
