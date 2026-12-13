@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 175 Amazing Supporters
+### ⭐ 176 Amazing Supporters
 
 </div>
 
@@ -2319,6 +2319,20 @@ Thanks to everyone supporting this project!
          alt="Adisanopalz" />
     <br/>
     <strong>@Adisanopalz</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/prathaaa8806">
+    <img src="https://avatars.githubusercontent.com/u/250487707?v=4&size=120"
+         width="90"
+         height="90"
+         alt="prathaaa8806" />
+    <br/>
+    <strong>@prathaaa8806</strong>
   </a>
 </td>
 
