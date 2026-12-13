@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 178 Amazing Supporters
+### ⭐ 179 Amazing Supporters
 
 </div>
 
@@ -2357,6 +2357,18 @@ Thanks to everyone supporting this project!
          alt="s2rn" />
     <br/>
     <strong>@s2rn</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/fiyinekisola">
+    <img src="https://avatars.githubusercontent.com/u/248296443?v=4&size=120"
+         width="90"
+         height="90"
+         alt="fiyinekisola" />
+    <br/>
+    <strong>@fiyinekisola</strong>
   </a>
 </td>
 
