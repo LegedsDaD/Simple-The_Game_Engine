@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 181 Amazing Supporters
+### ⭐ 180 Amazing Supporters
 
 </div>
 
@@ -1110,18 +1110,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/nerfsaksham">
-    <img src="https://avatars.githubusercontent.com/u/325280059?v=4&size=120"
-         width="90"
-         height="90"
-         alt="nerfsaksham" />
-    <br/>
-    <strong>@nerfsaksham</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
   <a href="https://github.com/Armen5570">
     <img src="https://avatars.githubusercontent.com/u/286051936?v=4&size=120"
          width="90"
@@ -1144,8 +1132,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/mzainulabideendev">
@@ -1158,6 +1144,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/sarbatra3">
@@ -1206,8 +1194,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/ldsh-weilinlai">
@@ -1220,6 +1206,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/gogozza11">
@@ -1268,8 +1256,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/kdbewn23">
@@ -1282,6 +1268,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/lovesmesjhy3">
@@ -1330,8 +1318,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/web3wizzz">
@@ -1344,6 +1330,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/dr1node">
@@ -1392,8 +1380,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/andriymelnyk1997">
@@ -1406,6 +1392,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Professor-101">
@@ -1454,8 +1442,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/leaderfrank">
@@ -1468,6 +1454,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/navadeep0508">
@@ -1516,8 +1504,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/vyasanbmathew2008">
@@ -1530,6 +1516,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/jamiejustcodes">
@@ -1578,8 +1566,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/senoritekoti">
@@ -1592,6 +1578,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/swarn007-byte">
@@ -1640,8 +1628,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/alexandereyyey-prog">
@@ -1654,6 +1640,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/nothingcodex">
@@ -1702,8 +1690,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/ayxanuser123">
@@ -1716,6 +1702,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/SpolyCode">
@@ -1764,8 +1752,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Grish2063">
@@ -1778,6 +1764,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/mudassiralladatkhan">
@@ -1826,8 +1814,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/amanda09486-sudo">
@@ -1840,6 +1826,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Malick-Tammal">
@@ -1888,8 +1876,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/brunnoceo">
@@ -1902,6 +1888,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/khoavd18">
@@ -1950,8 +1938,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Zakii360">
@@ -1964,6 +1950,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Cy-bit-commits">
@@ -2012,8 +2000,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/lifebeginner0-bot">
@@ -2026,6 +2012,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/rabbxdev">
@@ -2074,8 +2062,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/DMS-ranil">
@@ -2088,6 +2074,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/ChalynAI">
@@ -2136,8 +2124,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Akakeshaa">
@@ -2150,6 +2136,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/soumadipbiswas20013-droid">
@@ -2198,8 +2186,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/DEVKUMAR9012">
@@ -2212,6 +2198,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/klsdfernando">
@@ -2260,8 +2248,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/virensingh011">
@@ -2274,6 +2260,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/suvratjainX">
@@ -2322,8 +2310,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/prathaaa8806">
@@ -2336,6 +2322,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/MiSFiT-SeCuRiTY">
@@ -2384,8 +2372,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/ausafulislam">
