@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 180 Amazing Supporters
+### ⭐ 177 Amazing Supporters
 
 </div>
 
@@ -1916,18 +1916,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/haseeb45555">
-    <img src="https://avatars.githubusercontent.com/u/318666090?v=4&size=120"
-         width="90"
-         height="90"
-         alt="haseeb45555" />
-    <br/>
-    <strong>@haseeb45555</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
   <a href="https://github.com/TanayHingane">
     <img src="https://avatars.githubusercontent.com/u/157800375?v=4&size=120"
          width="90"
@@ -1950,8 +1938,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Cy-bit-commits">
@@ -1964,6 +1950,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/d-kavinraja">
@@ -2012,8 +2000,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/rabbxdev">
@@ -2026,6 +2012,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/haykmv066-spec">
@@ -2074,8 +2062,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/ChalynAI">
@@ -2088,6 +2074,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/littleghost16">
@@ -2136,8 +2124,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/soumadipbiswas20013-droid">
@@ -2150,6 +2136,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Sujalgayakwad">
@@ -2198,8 +2186,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/klsdfernando">
@@ -2212,6 +2198,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/mystictrio003-del">
@@ -2260,8 +2248,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/suvratjainX">
@@ -2274,6 +2260,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/gd4hchyrpb-ux">
@@ -2312,32 +2300,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/prathaaa8806">
-    <img src="https://avatars.githubusercontent.com/u/250487707?v=4&size=120"
-         width="90"
-         height="90"
-         alt="prathaaa8806" />
-    <br/>
-    <strong>@prathaaa8806</strong>
-  </a>
-</td>
-
-</tr>
-<tr>
-
-<td align="center" width="20%">
-  <a href="https://github.com/MiSFiT-SeCuRiTY">
-    <img src="https://avatars.githubusercontent.com/u/106611003?v=4&size=120"
-         width="90"
-         height="90"
-         alt="MiSFiT-SeCuRiTY" />
-    <br/>
-    <strong>@MiSFiT-SeCuRiTY</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
   <a href="https://github.com/s2rn">
     <img src="https://avatars.githubusercontent.com/u/218474623?v=4&size=120"
          width="90"
@@ -2360,6 +2322,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/alosikeniyif">
