@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 177 Amazing Supporters
+### ⭐ 178 Amazing Supporters
 
 </div>
 
@@ -2345,6 +2345,18 @@ Thanks to everyone supporting this project!
          alt="ausafulislam" />
     <br/>
     <strong>@ausafulislam</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/XODpedro">
+    <img src="https://avatars.githubusercontent.com/u/79691349?v=4&size=120"
+         width="90"
+         height="90"
+         alt="XODpedro" />
+    <br/>
+    <strong>@XODpedro</strong>
   </a>
 </td>
 
