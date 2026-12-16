@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 178 Amazing Supporters
+### ⭐ 179 Amazing Supporters
 
 </div>
 
@@ -2357,6 +2357,18 @@ Thanks to everyone supporting this project!
          alt="XODpedro" />
     <br/>
     <strong>@XODpedro</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/ashanpicture-hue">
+    <img src="https://avatars.githubusercontent.com/u/233733386?v=4&size=120"
+         width="90"
+         height="90"
+         alt="ashanpicture-hue" />
+    <br/>
+    <strong>@ashanpicture-hue</strong>
   </a>
 </td>
 
