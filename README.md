@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 181 Amazing Supporters
+### ⭐ 182 Amazing Supporters
 
 </div>
 
@@ -2395,6 +2395,18 @@ Thanks to everyone supporting this project!
          alt="itzzhazzy" />
     <br/>
     <strong>@itzzhazzy</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/mahmoodhassan10177">
+    <img src="https://avatars.githubusercontent.com/u/309385995?v=4&size=120"
+         width="90"
+         height="90"
+         alt="mahmoodhassan10177" />
+    <br/>
+    <strong>@mahmoodhassan10177</strong>
   </a>
 </td>
 
