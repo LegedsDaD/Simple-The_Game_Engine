@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 179 Amazing Supporters
+### ⭐ 180 Amazing Supporters
 
 </div>
 
@@ -2369,6 +2369,18 @@ Thanks to everyone supporting this project!
          alt="ashanpicture-hue" />
     <br/>
     <strong>@ashanpicture-hue</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/Narla7">
+    <img src="https://avatars.githubusercontent.com/u/271024610?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Narla7" />
+    <br/>
+    <strong>@Narla7</strong>
   </a>
 </td>
 
