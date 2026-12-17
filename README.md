@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 180 Amazing Supporters
+### ⭐ 181 Amazing Supporters
 
 </div>
 
@@ -2381,6 +2381,20 @@ Thanks to everyone supporting this project!
          alt="Narla7" />
     <br/>
     <strong>@Narla7</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/itzzhazzy">
+    <img src="https://avatars.githubusercontent.com/u/348118218?v=4&size=120"
+         width="90"
+         height="90"
+         alt="itzzhazzy" />
+    <br/>
+    <strong>@itzzhazzy</strong>
   </a>
 </td>
 
