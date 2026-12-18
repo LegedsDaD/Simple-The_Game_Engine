@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 184 Amazing Supporters
+### ⭐ 185 Amazing Supporters
 
 </div>
 
@@ -2431,6 +2431,18 @@ Thanks to everyone supporting this project!
          alt="ZEROBRENE" />
     <br/>
     <strong>@ZEROBRENE</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/ahmedkhemiri1">
+    <img src="https://avatars.githubusercontent.com/u/24758198?v=4&size=120"
+         width="90"
+         height="90"
+         alt="ahmedkhemiri1" />
+    <br/>
+    <strong>@ahmedkhemiri1</strong>
   </a>
 </td>
 
