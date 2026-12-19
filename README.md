@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 188 Amazing Supporters
+### ⭐ 189 Amazing Supporters
 
 </div>
 
@@ -2481,6 +2481,18 @@ Thanks to everyone supporting this project!
          alt="360-Host" />
     <br/>
     <strong>@360-Host</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/bwcummings1">
+    <img src="https://avatars.githubusercontent.com/u/81990728?v=4&size=120"
+         width="90"
+         height="90"
+         alt="bwcummings1" />
+    <br/>
+    <strong>@bwcummings1</strong>
   </a>
 </td>
 
