@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 188 Amazing Supporters
+### ⭐ 189 Amazing Supporters
 
 </div>
 
@@ -2481,6 +2481,18 @@ Thanks to everyone supporting this project!
          alt="bwcummings1" />
     <br/>
     <strong>@bwcummings1</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/Synalix">
+    <img src="https://avatars.githubusercontent.com/u/95099886?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Synalix" />
+    <br/>
+    <strong>@Synalix</strong>
   </a>
 </td>
 
