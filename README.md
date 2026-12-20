@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 191 Amazing Supporters
+### ⭐ 190 Amazing Supporters
 
 </div>
 
@@ -2436,20 +2436,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/bhabanisoren16-ship-it">
-    <img src="https://avatars.githubusercontent.com/u/297664516?v=4&size=120"
-         width="90"
-         height="90"
-         alt="bhabanisoren16-ship-it" />
-    <br/>
-    <strong>@bhabanisoren16-ship-it</strong>
-  </a>
-</td>
-
-</tr>
-<tr>
-
-<td align="center" width="20%">
   <a href="https://github.com/ft-mammoo">
     <img src="https://avatars.githubusercontent.com/u/150529462?v=4&size=120"
          width="90"
@@ -2460,6 +2446,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/360-Host">
@@ -2508,8 +2496,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Maxugoski">
