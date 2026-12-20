@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 190 Amazing Supporters
+### ⭐ 189 Amazing Supporters
 
 </div>
 
@@ -2362,18 +2362,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/itzzhazzy">
-    <img src="https://avatars.githubusercontent.com/u/348118218?v=4&size=120"
-         width="90"
-         height="90"
-         alt="itzzhazzy" />
-    <br/>
-    <strong>@itzzhazzy</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
   <a href="https://github.com/mahmoodhassan10177">
     <img src="https://avatars.githubusercontent.com/u/309385995?v=4&size=120"
          width="90"
@@ -2384,8 +2372,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/iamdinan">
@@ -2398,6 +2384,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/TnR0HhDK">
@@ -2446,8 +2434,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/360-Host">
@@ -2460,6 +2446,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/bwcummings1">
