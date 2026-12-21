@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 188 Amazing Supporters
+### ⭐ 187 Amazing Supporters
 
 </div>
 
@@ -2374,20 +2374,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/iamdinan">
-    <img src="https://avatars.githubusercontent.com/u/118002808?v=4&size=120"
-         width="90"
-         height="90"
-         alt="iamdinan" />
-    <br/>
-    <strong>@iamdinan</strong>
-  </a>
-</td>
-
-</tr>
-<tr>
-
-<td align="center" width="20%">
   <a href="https://github.com/TnR0HhDK">
     <img src="https://avatars.githubusercontent.com/u/370443013?v=4&size=120"
          width="90"
@@ -2398,6 +2384,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/ZEROBRENE">
@@ -2446,8 +2434,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/bwcummings1">
@@ -2460,6 +2446,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Synalix">
