@@ -2498,13 +2498,13 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/M3k-A">
-    <img src="https://avatars.githubusercontent.com/u/225684998?v=4&size=120"
+  <a href="https://github.com/devndesigner6">
+    <img src="https://avatars.githubusercontent.com/u/221837554?v=4&size=120"
          width="90"
          height="90"
-         alt="M3k-A" />
+         alt="devndesigner6" />
     <br/>
-    <strong>@M3k-A</strong>
+    <strong>@devndesigner6</strong>
   </a>
 </td>
 
