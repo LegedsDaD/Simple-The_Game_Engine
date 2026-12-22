@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 190 Amazing Supporters
+### ⭐ 189 Amazing Supporters
 
 </div>
 
@@ -2469,18 +2469,6 @@ Thanks to everyone supporting this project!
          alt="SuyogMagar" />
     <br/>
     <strong>@SuyogMagar</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
-  <a href="https://github.com/MiSFiT-SeCuRiTY">
-    <img src="https://avatars.githubusercontent.com/u/106611003?v=4&size=120"
-         width="90"
-         height="90"
-         alt="MiSFiT-SeCuRiTY" />
-    <br/>
-    <strong>@MiSFiT-SeCuRiTY</strong>
   </a>
 </td>
 
