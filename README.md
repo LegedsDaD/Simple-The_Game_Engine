@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 196 Amazing Supporters
+### ⭐ 195 Amazing Supporters
 
 </div>
 
@@ -1878,13 +1878,13 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/TarunMR007">
+  <a href="https://github.com/taru0-011">
     <img src="https://avatars.githubusercontent.com/u/209085915?v=4&size=120"
          width="90"
          height="90"
-         alt="TarunMR007" />
+         alt="taru0-011" />
     <br/>
-    <strong>@TarunMR007</strong>
+    <strong>@taru0-011</strong>
   </a>
 </td>
 
@@ -2567,20 +2567,6 @@ Thanks to everyone supporting this project!
          alt="shelkeaditya" />
     <br/>
     <strong>@shelkeaditya</strong>
-  </a>
-</td>
-
-</tr>
-<tr>
-
-<td align="center" width="20%">
-  <a href="https://github.com/AyushHarinkhede">
-    <img src="https://avatars.githubusercontent.com/u/186051420?v=4&size=120"
-         width="90"
-         height="90"
-         alt="AyushHarinkhede" />
-    <br/>
-    <strong>@AyushHarinkhede</strong>
   </a>
 </td>
 
