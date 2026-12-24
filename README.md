@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 193 Amazing Supporters
+### ⭐ 194 Amazing Supporters
 
 </div>
 
@@ -2543,6 +2543,18 @@ Thanks to everyone supporting this project!
          alt="Alameen1433" />
     <br/>
     <strong>@Alameen1433</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/maa101-hub">
+    <img src="https://avatars.githubusercontent.com/u/146525990?v=4&size=120"
+         width="90"
+         height="90"
+         alt="maa101-hub" />
+    <br/>
+    <strong>@maa101-hub</strong>
   </a>
 </td>
 
