@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 194 Amazing Supporters
+### ⭐ 195 Amazing Supporters
 
 </div>
 
@@ -2555,6 +2555,18 @@ Thanks to everyone supporting this project!
          alt="maa101-hub" />
     <br/>
     <strong>@maa101-hub</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/shelkeaditya">
+    <img src="https://avatars.githubusercontent.com/u/109543645?v=4&size=120"
+         width="90"
+         height="90"
+         alt="shelkeaditya" />
+    <br/>
+    <strong>@shelkeaditya</strong>
   </a>
 </td>
 
