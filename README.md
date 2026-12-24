@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 192 Amazing Supporters
+### ⭐ 193 Amazing Supporters
 
 </div>
 
@@ -2531,6 +2531,18 @@ Thanks to everyone supporting this project!
          alt="Cmakii" />
     <br/>
     <strong>@Cmakii</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/Alameen1433">
+    <img src="https://avatars.githubusercontent.com/u/70424187?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Alameen1433" />
+    <br/>
+    <strong>@Alameen1433</strong>
   </a>
 </td>
 
