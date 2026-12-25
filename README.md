@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 196 Amazing Supporters
+### ⭐ 197 Amazing Supporters
 
 </div>
 
@@ -2581,6 +2581,18 @@ Thanks to everyone supporting this project!
          alt="chamiyeah" />
     <br/>
     <strong>@chamiyeah</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/braces157">
+    <img src="https://avatars.githubusercontent.com/u/202907774?v=4&size=120"
+         width="90"
+         height="90"
+         alt="braces157" />
+    <br/>
+    <strong>@braces157</strong>
   </a>
 </td>
 
