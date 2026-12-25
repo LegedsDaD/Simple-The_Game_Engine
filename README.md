@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 195 Amazing Supporters
+### ⭐ 196 Amazing Supporters
 
 </div>
 
@@ -2567,6 +2567,20 @@ Thanks to everyone supporting this project!
          alt="shelkeaditya" />
     <br/>
     <strong>@shelkeaditya</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/chamiyeah">
+    <img src="https://avatars.githubusercontent.com/u/27493123?v=4&size=120"
+         width="90"
+         height="90"
+         alt="chamiyeah" />
+    <br/>
+    <strong>@chamiyeah</strong>
   </a>
 </td>
 
