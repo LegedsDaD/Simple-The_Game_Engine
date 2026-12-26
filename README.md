@@ -2374,20 +2374,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/ZEROBRENE">
-    <img src="https://avatars.githubusercontent.com/u/234146939?v=4&size=120"
-         width="90"
-         height="90"
-         alt="ZEROBRENE" />
-    <br/>
-    <strong>@ZEROBRENE</strong>
-  </a>
-</td>
-
-</tr>
-<tr>
-
-<td align="center" width="20%">
   <a href="https://github.com/ahmedkhemiri1">
     <img src="https://avatars.githubusercontent.com/u/24758198?v=4&size=120"
          width="90"
@@ -2398,6 +2384,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/ft-mammoo">
@@ -2446,8 +2434,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Maxugoski">
@@ -2460,6 +2446,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/SuyogMagar">
@@ -2508,8 +2496,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/abdulwahabXD">
@@ -2522,6 +2508,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Cmakii">
@@ -2570,8 +2558,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/chamiyeah">
@@ -2584,6 +2570,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/braces157">
@@ -2632,8 +2620,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/EdAn-EdAn">
@@ -2643,6 +2629,20 @@ Thanks to everyone supporting this project!
          alt="EdAn-EdAn" />
     <br/>
     <strong>@EdAn-EdAn</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/ZEROBRENE">
+    <img src="https://avatars.githubusercontent.com/u/234146939?v=4&size=120"
+         width="90"
+         height="90"
+         alt="ZEROBRENE" />
+    <br/>
+    <strong>@ZEROBRENE</strong>
   </a>
 </td>
 
