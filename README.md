@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 200 Amazing Supporters
+### ⭐ 201 Amazing Supporters
 
 </div>
 
@@ -2629,6 +2629,20 @@ Thanks to everyone supporting this project!
          alt="mah11-dot-ui" />
     <br/>
     <strong>@mah11-dot-ui</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/EdAn-EdAn">
+    <img src="https://avatars.githubusercontent.com/u/213277397?v=4&size=120"
+         width="90"
+         height="90"
+         alt="EdAn-EdAn" />
+    <br/>
+    <strong>@EdAn-EdAn</strong>
   </a>
 </td>
 
