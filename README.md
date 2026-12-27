@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 202 Amazing Supporters
+### ⭐ 203 Amazing Supporters
 
 </div>
 
@@ -2655,6 +2655,18 @@ Thanks to everyone supporting this project!
          alt="VarshithaY" />
     <br/>
     <strong>@VarshithaY</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/Daniel-KK-world">
+    <img src="https://avatars.githubusercontent.com/u/179134267?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Daniel-KK-world" />
+    <br/>
+    <strong>@Daniel-KK-world</strong>
   </a>
 </td>
 
