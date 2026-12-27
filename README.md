@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 204 Amazing Supporters
+### ⭐ 205 Amazing Supporters
 
 </div>
 
@@ -2679,6 +2679,18 @@ Thanks to everyone supporting this project!
          alt="CodeJay10" />
     <br/>
     <strong>@CodeJay10</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/usmanch96">
+    <img src="https://avatars.githubusercontent.com/u/224025076?v=4&size=120"
+         width="90"
+         height="90"
+         alt="usmanch96" />
+    <br/>
+    <strong>@usmanch96</strong>
   </a>
 </td>
 
