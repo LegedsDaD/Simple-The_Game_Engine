@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 205 Amazing Supporters
+### ⭐ 203 Amazing Supporters
 
 </div>
 
@@ -2548,18 +2548,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/shelkeaditya">
-    <img src="https://avatars.githubusercontent.com/u/109543645?v=4&size=120"
-         width="90"
-         height="90"
-         alt="shelkeaditya" />
-    <br/>
-    <strong>@shelkeaditya</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
   <a href="https://github.com/chamiyeah">
     <img src="https://avatars.githubusercontent.com/u/27493123?v=4&size=120"
          width="90"
@@ -2570,8 +2558,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/braces157">
@@ -2584,6 +2570,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/AyushHarinkhede">
@@ -2632,8 +2620,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/ZEROBRENE">
@@ -2646,6 +2632,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/VarshithaY">
@@ -2679,18 +2667,6 @@ Thanks to everyone supporting this project!
          alt="ahmadmustafa02" />
     <br/>
     <strong>@ahmadmustafa02</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
-  <a href="https://github.com/pbvimukthi">
-    <img src="https://avatars.githubusercontent.com/u/244784630?v=4&size=120"
-         width="90"
-         height="90"
-         alt="pbvimukthi" />
-    <br/>
-    <strong>@pbvimukthi</strong>
   </a>
 </td>
 
