@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 207 Amazing Supporters
+### ⭐ 208 Amazing Supporters
 
 </div>
 
@@ -2717,6 +2717,18 @@ Thanks to everyone supporting this project!
          alt="mukul-work" />
     <br/>
     <strong>@mukul-work</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/sachinC6">
+    <img src="https://avatars.githubusercontent.com/u/214538288?v=4&size=120"
+         width="90"
+         height="90"
+         alt="sachinC6" />
+    <br/>
+    <strong>@sachinC6</strong>
   </a>
 </td>
 
