@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 205 Amazing Supporters
+### ⭐ 206 Amazing Supporters
 
 </div>
 
@@ -1656,13 +1656,13 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/ehsaanullah0">
+  <a href="https://github.com/csehsaan">
     <img src="https://avatars.githubusercontent.com/u/225146296?v=4&size=120"
          width="90"
          height="90"
-         alt="ehsaanullah0" />
+         alt="csehsaan" />
     <br/>
-    <strong>@ehsaanullah0</strong>
+    <strong>@csehsaan</strong>
   </a>
 </td>
 
@@ -2691,6 +2691,20 @@ Thanks to everyone supporting this project!
          alt="usmanch96" />
     <br/>
     <strong>@usmanch96</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/Zenith-Mazer">
+    <img src="https://avatars.githubusercontent.com/u/246657711?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Zenith-Mazer" />
+    <br/>
+    <strong>@Zenith-Mazer</strong>
   </a>
 </td>
 
