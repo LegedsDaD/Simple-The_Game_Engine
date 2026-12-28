@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 210 Amazing Supporters
+### ⭐ 209 Amazing Supporters
 
 </div>
 
@@ -2574,18 +2574,6 @@ Thanks to everyone supporting this project!
 <tr>
 
 <td align="center" width="20%">
-  <a href="https://github.com/AyushHarinkhede">
-    <img src="https://avatars.githubusercontent.com/u/186051420?v=4&size=120"
-         width="90"
-         height="90"
-         alt="AyushHarinkhede" />
-    <br/>
-    <strong>@AyushHarinkhede</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
   <a href="https://github.com/monoyuh">
     <img src="https://avatars.githubusercontent.com/u/260057559?v=4&size=120"
          width="90"
@@ -2632,8 +2620,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Daniel-KK-world">
@@ -2646,6 +2632,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/ahmadmustafa02">
@@ -2694,8 +2682,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Samdarshil">
@@ -2708,6 +2694,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/mukul-work">
