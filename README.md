@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 210 Amazing Supporters
+### ⭐ 209 Amazing Supporters
 
 </div>
 
@@ -2729,18 +2729,6 @@ Thanks to everyone supporting this project!
          alt="PBX1BrownMunde" />
     <br/>
     <strong>@PBX1BrownMunde</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
-  <a href="https://github.com/VarshithaY">
-    <img src="https://avatars.githubusercontent.com/u/53168186?v=4&size=120"
-         width="90"
-         height="90"
-         alt="VarshithaY" />
-    <br/>
-    <strong>@VarshithaY</strong>
   </a>
 </td>
 
