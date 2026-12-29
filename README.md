@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 210 Amazing Supporters
+### ⭐ 211 Amazing Supporters
 
 </div>
 
@@ -2753,6 +2753,20 @@ Thanks to everyone supporting this project!
          alt="secarB" />
     <br/>
     <strong>@secarB</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/Jinkra">
+    <img src="https://avatars.githubusercontent.com/u/176322250?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Jinkra" />
+    <br/>
+    <strong>@Jinkra</strong>
   </a>
 </td>
 
