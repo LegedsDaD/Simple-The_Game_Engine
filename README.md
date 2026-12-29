@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 213 Amazing Supporters
+### ⭐ 214 Amazing Supporters
 
 </div>
 
@@ -2791,6 +2791,18 @@ Thanks to everyone supporting this project!
          alt="AyushHarinkhede" />
     <br/>
     <strong>@AyushHarinkhede</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/pteja8123-source">
+    <img src="https://avatars.githubusercontent.com/u/348973813?v=4&size=120"
+         width="90"
+         height="90"
+         alt="pteja8123-source" />
+    <br/>
+    <strong>@pteja8123-source</strong>
   </a>
 </td>
 
