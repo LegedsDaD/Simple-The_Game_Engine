@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 214 Amazing Supporters
+### ⭐ 215 Amazing Supporters
 
 </div>
 
@@ -2803,6 +2803,18 @@ Thanks to everyone supporting this project!
          alt="pteja8123-source" />
     <br/>
     <strong>@pteja8123-source</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/404ghosts">
+    <img src="https://avatars.githubusercontent.com/u/281199129?v=4&size=120"
+         width="90"
+         height="90"
+         alt="404ghosts" />
+    <br/>
+    <strong>@404ghosts</strong>
   </a>
 </td>
 
