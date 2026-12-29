@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 209 Amazing Supporters
+### ⭐ 210 Amazing Supporters
 
 </div>
 
@@ -2741,6 +2741,18 @@ Thanks to everyone supporting this project!
          alt="shelkeaditya" />
     <br/>
     <strong>@shelkeaditya</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/secarB">
+    <img src="https://avatars.githubusercontent.com/u/71128252?v=4&size=120"
+         width="90"
+         height="90"
+         alt="secarB" />
+    <br/>
+    <strong>@secarB</strong>
   </a>
 </td>
 
