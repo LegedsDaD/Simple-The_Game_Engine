@@ -2784,13 +2784,13 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/Muhammad-Iqbal-Latif">
-    <img src="https://avatars.githubusercontent.com/u/290488498?v=4&size=120"
+  <a href="https://github.com/AyushHarinkhede">
+    <img src="https://avatars.githubusercontent.com/u/186051420?v=4&size=120"
          width="90"
          height="90"
-         alt="Muhammad-Iqbal-Latif" />
+         alt="AyushHarinkhede" />
     <br/>
-    <strong>@Muhammad-Iqbal-Latif</strong>
+    <strong>@AyushHarinkhede</strong>
   </a>
 </td>
 
