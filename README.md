@@ -2808,20 +2808,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/abhishanfrancis">
-    <img src="https://avatars.githubusercontent.com/u/107831649?v=4&size=120"
-         width="90"
-         height="90"
-         alt="abhishanfrancis" />
-    <br/>
-    <strong>@abhishanfrancis</strong>
-  </a>
-</td>
-
-</tr>
-<tr>
-
-<td align="center" width="20%">
   <a href="https://github.com/lumesky-me">
     <img src="https://avatars.githubusercontent.com/u/363093772?v=4&size=120"
          width="90"
@@ -2832,6 +2818,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Codeghost404">
@@ -2841,6 +2829,18 @@ Thanks to everyone supporting this project!
          alt="Codeghost404" />
     <br/>
     <strong>@Codeghost404</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/mushfiqrimel">
+    <img src="https://avatars.githubusercontent.com/u/259405441?v=4&size=120"
+         width="90"
+         height="90"
+         alt="mushfiqrimel" />
+    <br/>
+    <strong>@mushfiqrimel</strong>
   </a>
 </td>
 
