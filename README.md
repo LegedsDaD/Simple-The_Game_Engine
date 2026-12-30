@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 216 Amazing Supporters
+### ⭐ 214 Amazing Supporters
 
 </div>
 
@@ -2772,18 +2772,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/VarshithaY">
-    <img src="https://avatars.githubusercontent.com/u/53168186?v=4&size=120"
-         width="90"
-         height="90"
-         alt="VarshithaY" />
-    <br/>
-    <strong>@VarshithaY</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
   <a href="https://github.com/AyushHarinkhede">
     <img src="https://avatars.githubusercontent.com/u/186051420?v=4&size=120"
          width="90"
@@ -2815,20 +2803,6 @@ Thanks to everyone supporting this project!
          alt="404ghosts" />
     <br/>
     <strong>@404ghosts</strong>
-  </a>
-</td>
-
-</tr>
-<tr>
-
-<td align="center" width="20%">
-  <a href="https://github.com/kurniawanpputra">
-    <img src="https://avatars.githubusercontent.com/u/40257210?v=4&size=120"
-         width="90"
-         height="90"
-         alt="kurniawanpputra" />
-    <br/>
-    <strong>@kurniawanpputra</strong>
   </a>
 </td>
 
