@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 215 Amazing Supporters
+### ⭐ 216 Amazing Supporters
 
 </div>
 
@@ -2815,6 +2815,20 @@ Thanks to everyone supporting this project!
          alt="404ghosts" />
     <br/>
     <strong>@404ghosts</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/kurniawanpputra">
+    <img src="https://avatars.githubusercontent.com/u/40257210?v=4&size=120"
+         width="90"
+         height="90"
+         alt="kurniawanpputra" />
+    <br/>
+    <strong>@kurniawanpputra</strong>
   </a>
 </td>
 
