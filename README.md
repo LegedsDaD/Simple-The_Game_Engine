@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 217 Amazing Supporters
+### ⭐ 216 Amazing Supporters
 
 </div>
 
@@ -2648,18 +2648,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/CodeJay10">
-    <img src="https://avatars.githubusercontent.com/u/115522187?v=4&size=120"
-         width="90"
-         height="90"
-         alt="CodeJay10" />
-    <br/>
-    <strong>@CodeJay10</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
   <a href="https://github.com/usmanch96">
     <img src="https://avatars.githubusercontent.com/u/224025076?v=4&size=120"
          width="90"
@@ -2694,8 +2682,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/mukul-work">
@@ -2708,6 +2694,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/sachinC6">
@@ -2756,8 +2744,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Jinkra">
@@ -2770,6 +2756,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/AyushHarinkhede">
@@ -2818,8 +2806,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Codeghost404">
@@ -2832,6 +2818,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/mushfiqrimel">
