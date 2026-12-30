@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 214 Amazing Supporters
+### ⭐ 216 Amazing Supporters
 
 </div>
 
@@ -2803,6 +2803,32 @@ Thanks to everyone supporting this project!
          alt="404ghosts" />
     <br/>
     <strong>@404ghosts</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/abhishanfrancis">
+    <img src="https://avatars.githubusercontent.com/u/107831649?v=4&size=120"
+         width="90"
+         height="90"
+         alt="abhishanfrancis" />
+    <br/>
+    <strong>@abhishanfrancis</strong>
+  </a>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" width="20%">
+  <a href="https://github.com/lumesky-me">
+    <img src="https://avatars.githubusercontent.com/u/363093772?v=4&size=120"
+         width="90"
+         height="90"
+         alt="lumesky-me" />
+    <br/>
+    <strong>@lumesky-me</strong>
   </a>
 </td>
 
