@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 216 Amazing Supporters
+### ⭐ 215 Amazing Supporters
 
 </div>
 
@@ -2672,18 +2672,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/Samdarshil">
-    <img src="https://avatars.githubusercontent.com/u/220330973?v=4&size=120"
-         width="90"
-         height="90"
-         alt="Samdarshil" />
-    <br/>
-    <strong>@Samdarshil</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
   <a href="https://github.com/mukul-work">
     <img src="https://avatars.githubusercontent.com/u/236465459?v=4&size=120"
          width="90"
@@ -2694,8 +2682,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/sachinC6">
@@ -2708,6 +2694,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/PBX1BrownMunde">
@@ -2756,8 +2744,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/AyushHarinkhede">
@@ -2770,6 +2756,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/pteja8123-source">
@@ -2818,8 +2806,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/mushfiqrimel">
