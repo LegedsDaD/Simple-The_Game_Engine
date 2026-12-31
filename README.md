@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 216 Amazing Supporters
+### ⭐ 217 Amazing Supporters
 
 </div>
 
@@ -2829,6 +2829,18 @@ Thanks to everyone supporting this project!
          alt="itsobai07" />
     <br/>
     <strong>@itsobai07</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/Usmancoder12">
+    <img src="https://avatars.githubusercontent.com/u/262421284?v=4&size=120"
+         width="90"
+         height="90"
+         alt="Usmancoder12" />
+    <br/>
+    <strong>@Usmancoder12</strong>
   </a>
 </td>
 
