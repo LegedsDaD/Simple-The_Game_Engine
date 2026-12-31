@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 218 Amazing Supporters
+### ⭐ 219 Amazing Supporters
 
 </div>
 
@@ -2853,6 +2853,18 @@ Thanks to everyone supporting this project!
          alt="parv15" />
     <br/>
     <strong>@parv15</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/BalajiHariharasudhan">
+    <img src="https://avatars.githubusercontent.com/u/185788432?v=4&size=120"
+         width="90"
+         height="90"
+         alt="BalajiHariharasudhan" />
+    <br/>
+    <strong>@BalajiHariharasudhan</strong>
   </a>
 </td>
 
