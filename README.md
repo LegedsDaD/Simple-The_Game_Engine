@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 217 Amazing Supporters
+### ⭐ 218 Amazing Supporters
 
 </div>
 
@@ -2841,6 +2841,18 @@ Thanks to everyone supporting this project!
          alt="Usmancoder12" />
     <br/>
     <strong>@Usmancoder12</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/parv15">
+    <img src="https://avatars.githubusercontent.com/u/97653340?v=4&size=120"
+         width="90"
+         height="90"
+         alt="parv15" />
+    <br/>
+    <strong>@parv15</strong>
   </a>
 </td>
 
