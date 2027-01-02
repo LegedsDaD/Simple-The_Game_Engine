@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 223 Amazing Supporters
+### ⭐ 222 Amazing Supporters
 
 </div>
 
@@ -2672,18 +2672,6 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/sachinC6">
-    <img src="https://avatars.githubusercontent.com/u/214538288?v=4&size=120"
-         width="90"
-         height="90"
-         alt="sachinC6" />
-    <br/>
-    <strong>@sachinC6</strong>
-  </a>
-</td>
-
-
-<td align="center" width="20%">
   <a href="https://github.com/PBX1BrownMunde">
     <img src="https://avatars.githubusercontent.com/u/374375475?v=4&size=120"
          width="90"
@@ -2694,8 +2682,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/shelkeaditya">
@@ -2708,6 +2694,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/secarB">
@@ -2756,8 +2744,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/404ghosts">
@@ -2770,6 +2756,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/lumesky-me">
@@ -2818,8 +2806,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Usmancoder12">
@@ -2832,6 +2818,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/parv15">
@@ -2880,8 +2868,6 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
-</tr>
-<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/NANDHAKRISHNANNK">
@@ -2894,6 +2880,8 @@ Thanks to everyone supporting this project!
   </a>
 </td>
 
+</tr>
+<tr>
 
 <td align="center" width="20%">
   <a href="https://github.com/Bashar-Omar">
@@ -2908,13 +2896,13 @@ Thanks to everyone supporting this project!
 
 
 <td align="center" width="20%">
-  <a href="https://github.com/Muhammad-Ahmad-cyber006">
-    <img src="https://avatars.githubusercontent.com/u/216336841?v=4&size=120"
+  <a href="https://github.com/theexploiters">
+    <img src="https://avatars.githubusercontent.com/u/185040501?v=4&size=120"
          width="90"
          height="90"
-         alt="Muhammad-Ahmad-cyber006" />
+         alt="theexploiters" />
     <br/>
-    <strong>@Muhammad-Ahmad-cyber006</strong>
+    <strong>@theexploiters</strong>
   </a>
 </td>
 
