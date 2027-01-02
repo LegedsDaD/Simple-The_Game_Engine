@@ -148,7 +148,7 @@ So Star 🌟 the project if you like it .
 
 Thanks to everyone supporting this project!
 
-### ⭐ 222 Amazing Supporters
+### ⭐ 223 Amazing Supporters
 
 </div>
 
@@ -2903,6 +2903,18 @@ Thanks to everyone supporting this project!
          alt="theexploiters" />
     <br/>
     <strong>@theexploiters</strong>
+  </a>
+</td>
+
+
+<td align="center" width="20%">
+  <a href="https://github.com/badgujarkunal93-blip">
+    <img src="https://avatars.githubusercontent.com/u/226441093?v=4&size=120"
+         width="90"
+         height="90"
+         alt="badgujarkunal93-blip" />
+    <br/>
+    <strong>@badgujarkunal93-blip</strong>
   </a>
 </td>
 
